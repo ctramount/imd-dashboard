@@ -2714,15 +2714,15 @@
       },
       "partner": {
         "jobs": 3548,
-        "share": 0.5252
+        "share": 0.5251
       },
       "unclear_bot": {
         "jobs": 196,
         "share": 0.029
       },
       "organic": {
-        "jobs": 2772,
-        "share": 0.4103
+        "jobs": 2773,
+        "share": 0.4104
       }
     },
     "last_7d": {
@@ -2736,50 +2736,50 @@
       },
       "partner": {
         "jobs": 1,
-        "share": 0.0065
+        "share": 0.0064
       },
       "unclear_bot": {
         "jobs": 0,
         "share": 0.0
       },
       "organic": {
-        "jobs": 154,
-        "share": 0.9935
+        "jobs": 155,
+        "share": 0.9936
       }
     },
-    "total_paid_incl_swarm": 6756,
-    "total_paid_7d_incl_swarm": 155
+    "total_paid_incl_swarm": 6757,
+    "total_paid_7d_incl_swarm": 156
   },
   "counts": {
-    "cache_jobs": 7601,
-    "core_paid_non_oracle": 6620,
-    "core_ex_top": 4605,
+    "cache_jobs": 7602,
+    "core_paid_non_oracle": 6621,
+    "core_ex_top": 4606,
     "distinct_payers": 661,
     "simd_in_core": 431,
     "swarmbrain_excluded": 138,
     "unpaid_or_missing_payer": 845,
     "oracle_skipped_in_cache": 0,
     "top_wallet_jobs": 2015,
-    "top_wallet_share": 0.3044,
-    "paid_incl_swarm": 6756,
-    "organic_all": 2772,
-    "organic_share": 0.4103,
+    "top_wallet_share": 0.3043,
+    "paid_incl_swarm": 6757,
+    "organic_all": 2773,
+    "organic_share": 0.4104,
     "organic_payers": 526,
-    "organic_7d": 154,
-    "organic_share_7d": 0.9935,
+    "organic_7d": 155,
+    "organic_share_7d": 0.9936,
     "organic_payers_7d": 19,
     "new_organic_payers_week": 8
   },
   "last_7d": {
-    "paid_non_oracle": 155,
-    "ex_top": 155,
+    "paid_non_oracle": 156,
+    "ex_top": 156,
     "distinct_payers": 20,
     "top_share_pct": 0.0,
     "simd": 0,
-    "organic": 154,
-    "organic_share_pct": 99.35,
+    "organic": 155,
+    "organic_share_pct": 99.36,
     "organic_payers": 19,
-    "paid_incl_swarm": 155
+    "paid_incl_swarm": 156
   },
-  "as_of": "2026-11-29T10:08:57.730992+00:00"
+  "as_of": "2026-11-29T11:12:24.702338+00:00"
 }
