@@ -57,7 +57,7 @@
       "wallet": "0x9fadab91f6fa03dbd7f4f8a08a338704baacf63f",
       "abbr": "0x9fad\u2026f63f",
       "count": 465,
-      "share": 0.0701,
+      "share": 0.07,
       "concentrated": true,
       "segment": "partner",
       "label": "SIMD payer"
@@ -2714,15 +2714,15 @@
       },
       "partner": {
         "jobs": 3548,
-        "share": 0.5238
+        "share": 0.5237
       },
       "unclear_bot": {
         "jobs": 196,
         "share": 0.0289
       },
       "organic": {
-        "jobs": 2790,
-        "share": 0.4119
+        "jobs": 2791,
+        "share": 0.412
       }
     },
     "last_7d": {
@@ -2743,43 +2743,43 @@
         "share": 0.0
       },
       "organic": {
-        "jobs": 150,
+        "jobs": 151,
         "share": 1.0
       }
     },
-    "total_paid_incl_swarm": 6774,
-    "total_paid_7d_incl_swarm": 150
+    "total_paid_incl_swarm": 6775,
+    "total_paid_7d_incl_swarm": 151
   },
   "counts": {
-    "cache_jobs": 7619,
-    "core_paid_non_oracle": 6638,
-    "core_ex_top": 4623,
+    "cache_jobs": 7620,
+    "core_paid_non_oracle": 6639,
+    "core_ex_top": 4624,
     "distinct_payers": 662,
     "simd_in_core": 431,
     "swarmbrain_excluded": 138,
     "unpaid_or_missing_payer": 845,
     "oracle_skipped_in_cache": 0,
     "top_wallet_jobs": 2015,
-    "top_wallet_share": 0.3036,
-    "paid_incl_swarm": 6774,
-    "organic_all": 2790,
-    "organic_share": 0.4119,
+    "top_wallet_share": 0.3035,
+    "paid_incl_swarm": 6775,
+    "organic_all": 2791,
+    "organic_share": 0.412,
     "organic_payers": 527,
-    "organic_7d": 150,
+    "organic_7d": 151,
     "organic_share_7d": 1.0,
     "organic_payers_7d": 19,
     "new_organic_payers_week": 0
   },
   "last_7d": {
-    "paid_non_oracle": 150,
-    "ex_top": 150,
+    "paid_non_oracle": 151,
+    "ex_top": 151,
     "distinct_payers": 19,
     "top_share_pct": 0.0,
     "simd": 0,
-    "organic": 150,
+    "organic": 151,
     "organic_share_pct": 100.0,
     "organic_payers": 19,
-    "paid_incl_swarm": 150
+    "paid_incl_swarm": 151
   },
-  "as_of": "2026-11-30T18:36:24.357338+00:00"
+  "as_of": "2026-11-30T19:06:58.307182+00:00"
 }
