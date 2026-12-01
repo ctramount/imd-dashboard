@@ -1,20 +1,24 @@
 {
- "t": 1796155419257,
- "total_prl": 415641749.2635036,
- "raw_top10_pct": 22.72054964014752,
- "raw_top100_pct": 61.46776159685392,
+ "t": 1796159034140,
+ "total_prl": 415669385.36768967,
+ "raw_top10_pct": 21.391968657149224,
+ "raw_top100_pct": 61.3251929642028,
  "scenarios": {
   "low": {
-   "top10_pct": 21.699071175620713,
-   "top100_pct": 53.87417483134644,
-   "top10_noncust_pct": 25.078718937327807,
-   "top100_noncust_pct": 62.26512082663595,
-   "custody_pct": 13.476157893682284,
-   "custody_prl": 56012538.402812764,
+   "top10_pct": 20.89409775934893,
+   "top100_pct": 53.80632315804253,
+   "top10_noncust_pct": 24.142233694176316,
+   "top100_noncust_pct": 62.17089834973143,
+   "custody_pct": 13.454164912714397,
+   "custody_prl": 55924844.59903529,
    "top_owners": [
     [
      "LAUNCH",
-     38057207.267037086
+     28057207.26522503
+    ],
+    [
+     "prl1phr9u2zmwwzkjk98wwxwxgcaugvv02xw692ya3qqu3fyn3ky7zr5s52yglq",
+     10769971.72793935
     ],
     [
      "prl1p7zrnafa6kf4h50v4x6njxqe3m4n0qfeek4xjv0xnfrch6mmztvdq3ze6vk",
@@ -55,24 +59,20 @@
     [
      "prl1prdeneazan6segqc7a4nsxj97gj70d7dtcfzvag3hsg64ms04lqfsamk88n",
      4052459.85583665
-    ],
-    [
-     "prl1pweex8p0250cseqxha5dqwkg9w2g8vy0lt40xcsmc0f85lezulmfqagu3sh",
-     4018718.33625593
     ]
    ]
   },
   "central": {
-   "top10_pct": 26.569784441199637,
-   "top100_pct": 55.210739365910236,
-   "top10_noncust_pct": 30.708049705596224,
-   "top100_noncust_pct": 63.809856360827176,
-   "custody_pct": 13.476157893682284,
-   "custody_prl": 56012538.402812764,
+   "top10_pct": 25.74043365219855,
+   "top100_pct": 55.177828114371685,
+   "top10_noncust_pct": 29.74196693143939,
+   "top100_noncust_pct": 63.755613495117615,
+   "custody_pct": 13.454164912714397,
+   "custody_prl": 55924844.59903529,
    "top_owners": [
     [
      "LAUNCH",
-     41283293.512523115
+     31283293.51071106
     ],
     [
      "C5",
@@ -81,6 +81,10 @@
     [
      "C389",
      13860009.99876941
+    ],
+    [
+     "prl1phr9u2zmwwzkjk98wwxwxgcaugvv02xw692ya3qqu3fyn3ky7zr5s52yglq",
+     10769971.72793935
     ],
     [
      "W7",
@@ -113,24 +117,20 @@
     [
      "prl1pnqtwecp697rds3ykrtrh0lyj3d57pl02tegmjj2t3hsemypvtp2sns5fs0",
      4205407.09937
-    ],
-    [
-     "prl1prdeneazan6segqc7a4nsxj97gj70d7dtcfzvag3hsg64ms04lqfsamk88n",
-     4052459.85583665
     ]
    ]
   },
   "high": {
-   "top10_pct": 29.608104112956173,
-   "top100_pct": 58.990354472556625,
-   "top10_noncust_pct": 33.02943515612146,
-   "top100_noncust_pct": 65.8069182834075,
-   "custody_pct": 10.358430372767653,
-   "custody_prl": 43053961.19761354,
+   "top10_pct": 28.39238724985854,
+   "top100_pct": 58.97025726225835,
+   "top10_noncust_pct": 31.665541789478855,
+   "top100_noncust_pct": 65.76851496288549,
+   "custody_pct": 10.336644676352408,
+   "custody_prl": 42966267.393836066,
    "top_owners": [
     [
      "LAUNCH",
-     41283293.512523115
+     31283293.51071106
     ],
     [
      "C5",
@@ -139,6 +139,10 @@
     [
      "C389",
      13860009.99876941
+    ],
+    [
+     "U:prl1phr9u2zmwwzk",
+     10769971.72793935
     ],
     [
      "M2",
@@ -171,28 +175,24 @@
     [
      "C33",
      5536115.2
-    ],
-    [
-     "C0AR",
-     4767579.13378291
     ]
    ]
   },
   "stress": {
-   "top10_pct": 37.42787922094528,
-   "top100_pct": 66.81012958054572,
-   "top10_noncust_pct": 38.402793766726326,
-   "top100_noncust_pct": 68.5503876044933,
-   "custody_pct": 2.5386552647785536,
-   "custody_prl": 10551711.15029561,
+   "top10_pct": 36.21164245398365,
+   "top100_pct": 66.78951246638346,
+   "top10_noncust_pct": 37.146771365613965,
+   "top100_noncust_pct": 68.5142838346078,
+   "custody_pct": 2.5173894722272987,
+   "custody_prl": 10464017.34651814,
    "top_owners": [
-    [
-     "LAUNCH",
-     41283293.512523115
-    ],
     [
      "BIG",
      41259285.025160946
+    ],
+    [
+     "LAUNCH",
+     31283293.51071106
     ],
     [
      "C5",
@@ -201,6 +201,10 @@
     [
      "C389",
      13860009.99876941
+    ],
+    [
+     "U:prl1phr9u2zmwwzk",
+     10769971.72793935
     ],
     [
      "M2",
@@ -229,10 +233,6 @@
     [
      "C33",
      5536115.2
-    ],
-    [
-     "C0AR",
-     4767579.13378291
     ]
    ]
   }
@@ -243,133 +243,130 @@
    "name": "Launch-week miner",
    "ranks": [
     1,
-    3,
-    21,
-    183
+    4,
+    22,
+    184
    ],
    "n_addr": 4,
-   "prl": 41283293.512523115,
-   "pct": 9.932422232770179,
+   "prl": 31283293.51071106,
+   "pct": 7.526003745269506,
    "confidence": "medium"
   },
   {
    "key": "C5",
    "name": "Multi-address holder C5",
    "ranks": [
-    4,
-    20,
+    5,
+    21,
     26
    ],
    "n_addr": 3,
    "prl": 13979698.99194374,
-   "pct": 3.3634010579339217,
+   "pct": 3.3631774395840295,
    "confidence": "medium"
   },
   {
    "key": "C389",
    "name": "Multi-address holder C389",
    "ranks": [
-    15,
+    16,
     25,
     31,
     33,
-    46
+    47
    ],
    "n_addr": 5,
    "prl": 13860009.99876941,
-   "pct": 3.334604866649862,
+   "pct": 3.3343831628372698,
    "confidence": "medium"
+  },
+  {
+   "key": "prl1phr9u2zmww\u2026",
+   "name": "Unknown single owner",
+   "ranks": [
+    2
+   ],
+   "n_addr": 1,
+   "prl": 10769971.72793935,
+   "pct": 2.5909946960401067,
+   "confidence": "low"
   },
   {
    "key": "W7",
    "name": "Holder (moved wallets)",
    "ranks": [
-    7
+    8
    ],
    "n_addr": 1,
    "prl": 6838665.99999778,
-   "pct": 1.6453270183073656,
+   "pct": 1.6452176274537238,
    "confidence": "medium"
   },
   {
    "key": "prl1pqlmx4fnl0\u2026",
    "name": "Large miner consolidation",
    "ranks": [
-    8
+    9
    ],
    "n_addr": 1,
    "prl": 6776669.52577,
-   "pct": 1.6304111744736711,
+   "pct": 1.6303027753115724,
    "confidence": "low"
   },
   {
    "key": "W8",
    "name": "Holder (moved wallets)",
    "ranks": [
-    9
+    10
    ],
    "n_addr": 1,
    "prl": 6717952.55,
-   "pct": 1.6162843511037752,
+   "pct": 1.6161768911745773,
    "confidence": "medium"
   },
   {
    "key": "W9",
    "name": "Holder (moved wallets)",
    "ranks": [
-    10
+    11
    ],
    "n_addr": 1,
    "prl": 6186108.90188103,
-   "pct": 1.4883271261470978,
+   "pct": 1.4882281735540779,
    "confidence": "medium"
   },
   {
    "key": "W10",
    "name": "Holder (moved wallets)",
    "ranks": [
-    11
+    12
    ],
    "n_addr": 1,
    "prl": 5815152.0122764,
-   "pct": 1.3990779373295774,
+   "pct": 1.398984918538679,
    "confidence": "medium"
   },
   {
    "key": "C0AR",
    "name": "Multi-address holder C0AR",
    "ranks": [
-    49,
-    82,
-    87,
-    92,
-    106
+    50,
+    83,
+    88,
+    93,
+    107
    ],
    "n_addr": 5,
    "prl": 4767579.13378291,
-   "pct": 1.1470404843187245,
+   "pct": 1.1469642224350107,
    "confidence": "medium"
-  },
-  {
-   "key": "C33",
-   "name": "Multi-address holder C33",
-   "ranks": [
-    43,
-    44,
-    54,
-    71
-   ],
-   "n_addr": 4,
-   "prl": 4209986.2,
-   "pct": 1.0128881921654609,
-   "confidence": "low"
   }
  ],
  "auto_labeled": {
   "n": 34,
-  "prl": 56986372.75937964,
-  "pct_of_top200": 19.33643510402694,
-  "refetched_this_run": 2
+  "prl": 67030631.23983374,
+  "pct_of_top200": 22.747972498773954,
+  "refetched_this_run": 3
  },
  "labels_version": "2026-11-19",
  "page": "https://cursor.com/canvas/store-d6e96841-b799-4ef6-afb0-d1e20a534760/624fb5da-70ab-4b0a-9e31-93715dd2ac72",
