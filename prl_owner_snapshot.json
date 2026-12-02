@@ -1,16 +1,16 @@
 {
- "t": 1796227917087,
- "total_prl": 416468318.7537314,
- "raw_top10_pct": 21.548219697135405,
- "raw_top100_pct": 60.7134601159784,
+ "t": 1796231258510,
+ "total_prl": 416498053.9388732,
+ "raw_top10_pct": 21.679921859663008,
+ "raw_top100_pct": 60.826600872590646,
  "scenarios": {
   "low": {
-   "top10_pct": 21.120887180159286,
-   "top100_pct": 53.297813237984414,
-   "top10_noncust_pct": 24.366136740566017,
-   "top100_noncust_pct": 61.48708594730933,
-   "custody_pct": 13.318687303448769,
-   "custody_prl": 55468113.092739776,
+   "top10_pct": 21.119379289582795,
+   "top100_pct": 53.23263883591699,
+   "top10_noncust_pct": 24.416135052613576,
+   "top100_noncust_pct": 61.54230582268344,
+   "custody_pct": 13.50236536588081,
+   "custody_prl": 56237088.984609984,
    "top_owners": [
     [
      "LAUNCH",
@@ -53,8 +53,8 @@
      4205407.09937
     ],
     [
-     "prl1pmzj4kghswzarx62urajwx29akxus5lttdnq7pwdxfg2l8r5qefgqeepsrm",
-     4189646.08232907
+     "prl1p3g3wajgrpquaaezn2l6xqr6slxxplt8s6p22ylc3dcpdv8ht7pqsxzszgd",
+     4167329.06470631
     ],
     [
      "prl1pqrd6z460hc5xyke9hxd6s2k2vjgw636ll8accf7szx6q4mvv60fqtcuw8r",
@@ -63,12 +63,12 @@
    ]
   },
   "central": {
-   "top10_pct": 25.95792608841148,
-   "top100_pct": 54.82276398495764,
-   "top10_noncust_pct": 29.946392458641505,
-   "top100_noncust_pct": 63.24634719928377,
-   "custody_pct": 13.318687303448769,
-   "custody_prl": 55468113.092739776,
+   "top10_pct": 25.956072865495226,
+   "top100_pct": 54.74423711467362,
+   "top10_noncust_pct": 30.00784122628111,
+   "top100_noncust_pct": 63.28986607118114,
+   "custody_pct": 13.50236536588081,
+   "custody_prl": 56237088.984609984,
    "top_owners": [
     [
      "LAUNCH",
@@ -121,12 +121,12 @@
    ]
   },
   "high": {
-   "top10_pct": 28.604792302056897,
-   "top100_pct": 58.65985876283199,
-   "top10_noncust_pct": 31.85336989545881,
-   "top100_noncust_pct": 65.3217181043296,
-   "custody_pct": 10.198536619715858,
-   "custody_prl": 42473673.997614264,
+   "top10_pct": 28.602750110534036,
+   "top100_pct": 58.552281499815706,
+   "top10_noncust_pct": 31.916456209595836,
+   "top100_noncust_pct": 65.3357219581675,
+   "custody_pct": 10.382437440111293,
+   "custody_prl": 43242649.88948449,
    "top_owners": [
     [
      "LAUNCH",
@@ -179,16 +179,16 @@
    ]
   },
   "stress": {
-   "top10_pct": 36.3598239918542,
-   "top100_pct": 66.4148904526293,
-   "top10_noncust_pct": 37.27053126061414,
-   "top100_noncust_pct": 68.07838925016625,
-   "custody_pct": 2.4435049299185554,
-   "custody_prl": 10176423.900296351,
+   "top10_pct": 36.406502953117545,
+   "top100_pct": 66.35603434239921,
+   "top10_noncust_pct": 37.37016155316013,
+   "top100_noncust_pct": 68.11243932425421,
+   "custody_pct": 2.57868459752778,
+   "custody_prl": 10740171.165924668,
    "top_owners": [
     [
      "BIG",
-     41054285.07516094
+     41259513.701402836
     ],
     [
      "LAUNCH",
@@ -245,11 +245,11 @@
     1,
     4,
     22,
-    188
+    187
    ],
    "n_addr": 4,
    "prl": 31283293.51252312,
-   "pct": 7.511566211359703,
+   "pct": 7.511029935595898,
    "confidence": "medium"
   },
   {
@@ -262,7 +262,7 @@
    ],
    "n_addr": 3,
    "prl": 13979698.99194374,
-   "pct": 3.3567256769440603,
+   "pct": 3.3564860291029,
    "confidence": "medium"
   },
   {
@@ -277,7 +277,7 @@
    ],
    "n_addr": 5,
    "prl": 13860009.99876941,
-   "pct": 3.327986637793977,
+   "pct": 3.3277490417286697,
    "confidence": "medium"
   },
   {
@@ -288,40 +288,40 @@
    ],
    "n_addr": 1,
    "prl": 11881407.83709914,
-   "pct": 2.8528959592061853,
+   "pct": 2.8526922814489066,
    "confidence": "low"
   },
   {
    "key": "W7",
    "name": "Holder (moved wallets)",
    "ranks": [
-    7
+    8
    ],
    "n_addr": 1,
    "prl": 6838665.99999778,
-   "pct": 1.6420615187398353,
+   "pct": 1.64194428649154,
    "confidence": "medium"
   },
   {
    "key": "prl1pqlmx4fnl0\u2026",
    "name": "Large miner consolidation",
    "ranks": [
-    8
+    9
    ],
    "n_addr": 1,
    "prl": 6776669.42547,
-   "pct": 1.6271752544704898,
+   "pct": 1.6270590850022484,
    "confidence": "low"
   },
   {
    "key": "W8",
    "name": "Holder (moved wallets)",
    "ranks": [
-    9
+    10
    ],
    "n_addr": 1,
    "prl": 6717952.55,
-   "pct": 1.61307649285383,
+   "pct": 1.612961329943201,
    "confidence": "medium"
   },
   {
@@ -332,7 +332,7 @@
    ],
    "n_addr": 1,
    "prl": 6186108.90188103,
-   "pct": 1.4853732260818229,
+   "pct": 1.4852671803333146,
    "confidence": "medium"
   },
   {
@@ -343,7 +343,7 @@
    ],
    "n_addr": 1,
    "prl": 5815152.0122764,
-   "pct": 1.3963011711618456,
+   "pct": 1.3962014845644042,
    "confidence": "medium"
   },
   {
@@ -354,21 +354,21 @@
     80,
     86,
     91,
-    106
+    105
    ],
    "n_addr": 5,
    "prl": 4767579.13378291,
-   "pct": 1.1447639397997291,
+   "pct": 1.1446822112841415,
    "confidence": "medium"
   }
  ],
  "auto_labeled": {
   "n": 38,
-  "prl": 57571391.29189159,
-  "pct_of_top200": 19.551106868736056,
-  "refetched_this_run": 2
+  "prl": 56968839.58832903,
+  "pct_of_top200": 19.349030310799414,
+  "refetched_this_run": 1
  },
  "labels_version": "2026-11-19",
  "page": "https://cursor.com/canvas/store-d6e96841-b799-4ef6-afb0-d1e20a534760/624fb5da-70ab-4b0a-9e31-93715dd2ac72",
- "big_cluster_prl": 41054285.07516095
+ "big_cluster_prl": 41259513.70140284
 }
