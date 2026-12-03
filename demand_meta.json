@@ -143,7 +143,7 @@
       "label": "Identity Units payer",
       "confidence": "high",
       "jobs": 1550,
-      "share": 0.2256,
+      "share": 0.2255,
       "evidence": "IDENTITY UNITS create/review flood; public @IdentityUnits mint pipeline.",
       "source": "manual"
     },
@@ -2714,15 +2714,15 @@
       },
       "partner": {
         "jobs": 3548,
-        "share": 0.5163
+        "share": 0.5162
       },
       "unclear_bot": {
         "jobs": 196,
         "share": 0.0285
       },
       "organic": {
-        "jobs": 2887,
-        "share": 0.4201
+        "jobs": 2888,
+        "share": 0.4202
       }
     },
     "last_7d": {
@@ -2743,17 +2743,17 @@
         "share": 0.0
       },
       "organic": {
-        "jobs": 183,
+        "jobs": 184,
         "share": 0.9946
       }
     },
-    "total_paid_incl_swarm": 6872,
-    "total_paid_7d_incl_swarm": 184
+    "total_paid_incl_swarm": 6873,
+    "total_paid_7d_incl_swarm": 185
   },
   "counts": {
-    "cache_jobs": 7717,
-    "core_paid_non_oracle": 6736,
-    "core_ex_top": 4721,
+    "cache_jobs": 7718,
+    "core_paid_non_oracle": 6737,
+    "core_ex_top": 4722,
     "distinct_payers": 667,
     "simd_in_core": 432,
     "swarmbrain_excluded": 138,
@@ -2761,25 +2761,25 @@
     "oracle_skipped_in_cache": 0,
     "top_wallet_jobs": 2015,
     "top_wallet_share": 0.2991,
-    "paid_incl_swarm": 6872,
-    "organic_all": 2887,
-    "organic_share": 0.4201,
+    "paid_incl_swarm": 6873,
+    "organic_all": 2888,
+    "organic_share": 0.4202,
     "organic_payers": 532,
-    "organic_7d": 183,
+    "organic_7d": 184,
     "organic_share_7d": 0.9946,
     "organic_payers_7d": 20,
     "new_organic_payers_week": 5
   },
   "last_7d": {
-    "paid_non_oracle": 184,
-    "ex_top": 184,
+    "paid_non_oracle": 185,
+    "ex_top": 185,
     "distinct_payers": 21,
     "top_share_pct": 0.0,
     "simd": 1,
-    "organic": 183,
+    "organic": 184,
     "organic_share_pct": 99.46,
     "organic_payers": 20,
-    "paid_incl_swarm": 184
+    "paid_incl_swarm": 185
   },
-  "as_of": "2026-12-03T17:05:38.128173+00:00"
+  "as_of": "2026-12-03T18:13:41.663269+00:00"
 }
