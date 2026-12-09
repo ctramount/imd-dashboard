@@ -48,7 +48,7 @@
       "wallet": "0x21919137e69ed667ac404c7fcb71b8179b645f46",
       "abbr": "0x2191\u20265f46",
       "count": 1550,
-      "share": 0.2266,
+      "share": 0.2265,
       "concentrated": true,
       "segment": "partner",
       "label": "Identity Units payer"
@@ -84,7 +84,7 @@
       "wallet": "0x8a3b860f6dbfbbbb07f21905ed8cb0234538bdc8",
       "abbr": "0x8a3b\u2026bdc8",
       "count": 196,
-      "share": 0.0287,
+      "share": 0.0286,
       "concentrated": false,
       "segment": "unclear_bot",
       "label": "Pepeolithic / workflow bot"
@@ -129,7 +129,7 @@
       "wallet": "0x83027ad9d0d5374335086c539dadd1db983441b0",
       "abbr": "0x8302\u202641b0",
       "count": 105,
-      "share": 0.0154,
+      "share": 0.0153,
       "concentrated": false,
       "segment": "organic",
       "label": null
@@ -143,7 +143,7 @@
       "label": "Identity Units payer",
       "confidence": "high",
       "jobs": 1550,
-      "share": 0.2222,
+      "share": 0.2221,
       "evidence": "IDENTITY UNITS create/review flood; public @IdentityUnits mint pipeline.",
       "source": "manual"
     },
@@ -154,7 +154,7 @@
       "label": "SIMD payer",
       "confidence": "high",
       "jobs": 465,
-      "share": 0.0667,
+      "share": 0.0666,
       "evidence": "SIMD-tagged jobs; funded by SIMD deployer; IMDJobsPayer refunds.",
       "source": "manual"
     },
@@ -462,7 +462,7 @@
       "label": "auto: partner",
       "confidence": "medium",
       "jobs": 15,
-      "share": 0.0022,
+      "share": 0.0021,
       "evidence": "Received IMDJobsPayer refund(s) (SIMD fee subsidy loop).",
       "source": "auto_funder"
     },
@@ -473,7 +473,7 @@
       "label": "auto: partner",
       "confidence": "medium",
       "jobs": 15,
-      "share": 0.0022,
+      "share": 0.0021,
       "evidence": "Received IMDJobsPayer refund(s) (SIMD fee subsidy loop).",
       "source": "auto_funder"
     },
@@ -2710,19 +2710,19 @@
       },
       "team_adjacent": {
         "jobs": 105,
-        "share": 0.0151
+        "share": 0.015
       },
       "partner": {
         "jobs": 3551,
-        "share": 0.509
+        "share": 0.5088
       },
       "unclear_bot": {
         "jobs": 196,
         "share": 0.0281
       },
       "organic": {
-        "jobs": 2988,
-        "share": 0.4283
+        "jobs": 2991,
+        "share": 0.4286
       }
     },
     "last_7d": {
@@ -2736,50 +2736,50 @@
       },
       "partner": {
         "jobs": 3,
-        "share": 0.0238
+        "share": 0.0233
       },
       "unclear_bot": {
         "jobs": 0,
         "share": 0.0
       },
       "organic": {
-        "jobs": 123,
-        "share": 0.9762
+        "jobs": 126,
+        "share": 0.9767
       }
     },
-    "total_paid_incl_swarm": 6976,
-    "total_paid_7d_incl_swarm": 126
+    "total_paid_incl_swarm": 6979,
+    "total_paid_7d_incl_swarm": 129
   },
   "counts": {
-    "cache_jobs": 7821,
-    "core_paid_non_oracle": 6840,
-    "core_ex_top": 4825,
+    "cache_jobs": 7824,
+    "core_paid_non_oracle": 6843,
+    "core_ex_top": 4828,
     "distinct_payers": 673,
     "simd_in_core": 432,
     "swarmbrain_excluded": 138,
     "unpaid_or_missing_payer": 845,
     "oracle_skipped_in_cache": 0,
     "top_wallet_jobs": 2015,
-    "top_wallet_share": 0.2946,
-    "paid_incl_swarm": 6976,
-    "organic_all": 2988,
-    "organic_share": 0.4283,
+    "top_wallet_share": 0.2945,
+    "paid_incl_swarm": 6979,
+    "organic_all": 2991,
+    "organic_share": 0.4286,
     "organic_payers": 538,
-    "organic_7d": 123,
-    "organic_share_7d": 0.9762,
+    "organic_7d": 126,
+    "organic_share_7d": 0.9767,
     "organic_payers_7d": 20,
     "new_organic_payers_week": 0
   },
   "last_7d": {
-    "paid_non_oracle": 126,
-    "ex_top": 126,
+    "paid_non_oracle": 129,
+    "ex_top": 129,
     "distinct_payers": 22,
     "top_share_pct": 0.0,
     "simd": 0,
-    "organic": 123,
-    "organic_share_pct": 97.62,
+    "organic": 126,
+    "organic_share_pct": 97.67,
     "organic_payers": 20,
-    "paid_incl_swarm": 126
+    "paid_incl_swarm": 129
   },
-  "as_of": "2026-12-09T05:03:57.135763+00:00"
+  "as_of": "2026-12-09T08:04:52.065257+00:00"
 }
