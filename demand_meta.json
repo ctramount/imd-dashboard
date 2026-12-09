@@ -57,7 +57,7 @@
       "wallet": "0x9fadab91f6fa03dbd7f4f8a08a338704baacf63f",
       "abbr": "0x9fad\u2026f63f",
       "count": 465,
-      "share": 0.068,
+      "share": 0.0679,
       "concentrated": true,
       "segment": "partner",
       "label": "SIMD payer"
@@ -264,7 +264,7 @@
       "label": "auto: partner",
       "confidence": "medium",
       "jobs": 52,
-      "share": 0.0075,
+      "share": 0.0074,
       "evidence": "Received IMDJobsPayer refund(s) (SIMD fee subsidy loop).",
       "source": "auto_funder"
     },
@@ -2714,15 +2714,15 @@
       },
       "partner": {
         "jobs": 3551,
-        "share": 0.5088
+        "share": 0.5087
       },
       "unclear_bot": {
         "jobs": 196,
         "share": 0.0281
       },
       "organic": {
-        "jobs": 2991,
-        "share": 0.4286
+        "jobs": 2992,
+        "share": 0.4287
       }
     },
     "last_7d": {
@@ -2736,50 +2736,50 @@
       },
       "partner": {
         "jobs": 3,
-        "share": 0.0233
+        "share": 0.0231
       },
       "unclear_bot": {
         "jobs": 0,
         "share": 0.0
       },
       "organic": {
-        "jobs": 126,
-        "share": 0.9767
+        "jobs": 127,
+        "share": 0.9769
       }
     },
-    "total_paid_incl_swarm": 6979,
-    "total_paid_7d_incl_swarm": 129
+    "total_paid_incl_swarm": 6980,
+    "total_paid_7d_incl_swarm": 130
   },
   "counts": {
-    "cache_jobs": 7824,
-    "core_paid_non_oracle": 6843,
-    "core_ex_top": 4828,
+    "cache_jobs": 7825,
+    "core_paid_non_oracle": 6844,
+    "core_ex_top": 4829,
     "distinct_payers": 673,
     "simd_in_core": 432,
     "swarmbrain_excluded": 138,
     "unpaid_or_missing_payer": 845,
     "oracle_skipped_in_cache": 0,
     "top_wallet_jobs": 2015,
-    "top_wallet_share": 0.2945,
-    "paid_incl_swarm": 6979,
-    "organic_all": 2991,
-    "organic_share": 0.4286,
+    "top_wallet_share": 0.2944,
+    "paid_incl_swarm": 6980,
+    "organic_all": 2992,
+    "organic_share": 0.4287,
     "organic_payers": 538,
-    "organic_7d": 126,
-    "organic_share_7d": 0.9767,
+    "organic_7d": 127,
+    "organic_share_7d": 0.9769,
     "organic_payers_7d": 20,
     "new_organic_payers_week": 0
   },
   "last_7d": {
-    "paid_non_oracle": 129,
-    "ex_top": 129,
+    "paid_non_oracle": 130,
+    "ex_top": 130,
     "distinct_payers": 22,
     "top_share_pct": 0.0,
     "simd": 0,
-    "organic": 126,
-    "organic_share_pct": 97.67,
+    "organic": 127,
+    "organic_share_pct": 97.69,
     "organic_payers": 20,
-    "paid_incl_swarm": 129
+    "paid_incl_swarm": 130
   },
-  "as_of": "2026-12-09T08:04:52.065257+00:00"
+  "as_of": "2026-12-09T10:03:24.930502+00:00"
 }
