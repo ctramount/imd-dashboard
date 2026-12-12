@@ -2721,8 +2721,8 @@
         "share": 0.0279
       },
       "organic": {
-        "jobs": 3028,
-        "share": 0.4316
+        "jobs": 3029,
+        "share": 0.4317
       }
     },
     "last_7d": {
@@ -2736,50 +2736,50 @@
       },
       "partner": {
         "jobs": 2,
-        "share": 0.0256
+        "share": 0.0253
       },
       "unclear_bot": {
         "jobs": 0,
         "share": 0.0
       },
       "organic": {
-        "jobs": 76,
-        "share": 0.9744
+        "jobs": 77,
+        "share": 0.9747
       }
     },
-    "total_paid_incl_swarm": 7016,
-    "total_paid_7d_incl_swarm": 78
+    "total_paid_incl_swarm": 7017,
+    "total_paid_7d_incl_swarm": 79
   },
   "counts": {
-    "cache_jobs": 7861,
-    "core_paid_non_oracle": 6880,
-    "core_ex_top": 4865,
+    "cache_jobs": 7862,
+    "core_paid_non_oracle": 6881,
+    "core_ex_top": 4866,
     "distinct_payers": 674,
     "simd_in_core": 432,
     "swarmbrain_excluded": 138,
     "unpaid_or_missing_payer": 845,
     "oracle_skipped_in_cache": 0,
     "top_wallet_jobs": 2015,
-    "top_wallet_share": 0.2929,
-    "paid_incl_swarm": 7016,
-    "organic_all": 3028,
-    "organic_share": 0.4316,
+    "top_wallet_share": 0.2928,
+    "paid_incl_swarm": 7017,
+    "organic_all": 3029,
+    "organic_share": 0.4317,
     "organic_payers": 539,
-    "organic_7d": 76,
-    "organic_share_7d": 0.9744,
-    "organic_payers_7d": 13,
+    "organic_7d": 77,
+    "organic_share_7d": 0.9747,
+    "organic_payers_7d": 14,
     "new_organic_payers_week": 1
   },
   "last_7d": {
-    "paid_non_oracle": 78,
-    "ex_top": 78,
-    "distinct_payers": 14,
+    "paid_non_oracle": 79,
+    "ex_top": 79,
+    "distinct_payers": 15,
     "top_share_pct": 0.0,
     "simd": 0,
-    "organic": 76,
-    "organic_share_pct": 97.44,
-    "organic_payers": 13,
-    "paid_incl_swarm": 78
+    "organic": 77,
+    "organic_share_pct": 97.47,
+    "organic_payers": 14,
+    "paid_incl_swarm": 79
   },
-  "as_of": "2026-12-12T11:07:02.224262+00:00"
+  "as_of": "2026-12-12T13:55:30.637311+00:00"
 }
