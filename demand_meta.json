@@ -176,7 +176,7 @@
       "label": "auto: partner",
       "confidence": "medium",
       "jobs": 198,
-      "share": 0.0282,
+      "share": 0.0281,
       "evidence": "Received IMDJobsPayer refund(s) (SIMD fee subsidy loop).",
       "source": "auto_funder"
     },
@@ -2714,14 +2714,14 @@
       },
       "partner": {
         "jobs": 3551,
-        "share": 0.5049
+        "share": 0.5048
       },
       "unclear_bot": {
         "jobs": 196,
         "share": 0.0279
       },
       "organic": {
-        "jobs": 3045,
+        "jobs": 3046,
         "share": 0.433
       }
     },
@@ -2743,43 +2743,43 @@
         "share": 0.0
       },
       "organic": {
-        "jobs": 73,
+        "jobs": 74,
         "share": 1.0
       }
     },
-    "total_paid_incl_swarm": 7033,
-    "total_paid_7d_incl_swarm": 73
+    "total_paid_incl_swarm": 7034,
+    "total_paid_7d_incl_swarm": 74
   },
   "counts": {
-    "cache_jobs": 7878,
-    "core_paid_non_oracle": 6897,
-    "core_ex_top": 4882,
+    "cache_jobs": 7879,
+    "core_paid_non_oracle": 6898,
+    "core_ex_top": 4883,
     "distinct_payers": 675,
     "simd_in_core": 432,
     "swarmbrain_excluded": 138,
     "unpaid_or_missing_payer": 845,
     "oracle_skipped_in_cache": 0,
     "top_wallet_jobs": 2015,
-    "top_wallet_share": 0.2922,
-    "paid_incl_swarm": 7033,
-    "organic_all": 3045,
+    "top_wallet_share": 0.2921,
+    "paid_incl_swarm": 7034,
+    "organic_all": 3046,
     "organic_share": 0.433,
     "organic_payers": 540,
-    "organic_7d": 73,
+    "organic_7d": 74,
     "organic_share_7d": 1.0,
     "organic_payers_7d": 12,
     "new_organic_payers_week": 0
   },
   "last_7d": {
-    "paid_non_oracle": 73,
-    "ex_top": 73,
+    "paid_non_oracle": 74,
+    "ex_top": 74,
     "distinct_payers": 12,
     "top_share_pct": 0.0,
     "simd": 0,
-    "organic": 73,
+    "organic": 74,
     "organic_share_pct": 100.0,
     "organic_payers": 12,
-    "paid_incl_swarm": 73
+    "paid_incl_swarm": 74
   },
-  "as_of": "2026-12-14T13:18:25.478202+00:00"
+  "as_of": "2026-12-14T14:24:11.767473+00:00"
 }
