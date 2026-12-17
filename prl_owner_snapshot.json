@@ -1,16 +1,16 @@
 {
- "t": 1797524012094,
- "total_prl": 431069128.6717841,
- "raw_top10_pct": 25.92972136878997,
- "raw_top100_pct": 65.73358486022671,
+ "t": 1797528316685,
+ "total_prl": 431092104.128839,
+ "raw_top10_pct": 25.914232974580685,
+ "raw_top100_pct": 65.69823188113725,
  "scenarios": {
   "low": {
-   "top10_pct": 25.61144401783547,
-   "top100_pct": 57.8859405142509,
-   "top10_noncust_pct": 29.482371009206194,
-   "top100_noncust_pct": 66.6348517197828,
-   "custody_pct": 13.129632586748148,
-   "custody_prl": 56597792.78950187,
+   "top10_pct": 25.825183410987876,
+   "top100_pct": 57.84534477470225,
+   "top10_noncust_pct": 29.70296946621659,
+   "top100_noncust_pct": 66.53112515261815,
+   "custody_pct": 13.055213417766915,
+   "custody_prl": 56279994.22116191,
    "top_owners": [
     [
      "prl1pf8czcgddmx84kxvejd684h7hwecfv2grl5au36p977et36q4d4pq22nrdn",
@@ -37,6 +37,10 @@
      6776669.52577
     ],
     [
+     "prl1ps8acswsr9xxh8nnfd6dl3m4sqmwj7wm6cchr8t3saau7gsuu3lfqad5x64",
+     6742450.00589078
+    ],
+    [
      "prl1pzye599grkeksxcfxtkuy8l2fqzgt8l4fe8h0638vgdt943uj9dmsg0z7jz",
      6717952.55
     ],
@@ -45,16 +49,12 @@
      6438461.47525243
     ],
     [
-     "prl1ps8acswsr9xxh8nnfd6dl3m4sqmwj7wm6cchr8t3saau7gsuu3lfqad5x64",
-     5815152.0122764
-    ],
-    [
      "prl1pdcpzac28ave4472m387ake92vvj6hqa43fnz7fc8gg8gmqgyedjqfvtuml",
      5002033.57473539
     ],
     [
      "prl1pweex8p0250cseqxha5dqwkg9w2g8vy0lt40xcsmc0f85lezulmfqagu3sh",
-     4757475.6870761
+     4757476.69705111
     ],
     [
      "C33",
@@ -63,12 +63,12 @@
    ]
   },
   "central": {
-   "top10_pct": 29.79919000137061,
-   "top100_pct": 59.41004964223936,
-   "top10_noncust_pct": 34.303055102337254,
-   "top100_noncust_pct": 68.38931549537398,
-   "custody_pct": 13.129632586748148,
-   "custody_prl": 56597792.78950187,
+   "top10_pct": 30.01270620468242,
+   "top100_pct": 59.369372673868654,
+   "top10_noncust_pct": 34.51927065954226,
+   "top100_noncust_pct": 68.28399379382755,
+   "custody_pct": 13.055213417766915,
+   "custody_prl": 56279994.22116191,
    "top_owners": [
     [
      "prl1pf8czcgddmx84kxvejd684h7hwecfv2grl5au36p977et36q4d4pq22nrdn",
@@ -99,16 +99,16 @@
      6776669.52577
     ],
     [
+     "W10",
+     6742450.00589078
+    ],
+    [
      "W8",
      6717952.55
     ],
     [
      "W9",
      6438461.47525243
-    ],
-    [
-     "W10",
-     5815152.0122764
     ],
     [
      "prl1pdcpzac28ave4472m387ake92vvj6hqa43fnz7fc8gg8gmqgyedjqfvtuml",
@@ -121,12 +121,12 @@
    ]
   },
   "high": {
-   "top10_pct": 30.494053775104714,
-   "top100_pct": 62.82694618754197,
-   "top10_noncust_pct": 33.91361027426055,
-   "top100_noncust_pct": 69.87226373509344,
-   "custody_pct": 10.083139104040422,
-   "custody_prl": 43465299.878550984,
+   "top10_pct": 30.55054335836354,
+   "top100_pct": 62.786087112472764,
+   "top10_noncust_pct": 33.94839861915428,
+   "top100_noncust_pct": 69.76920469231698,
+   "custody_pct": 10.0088823007799,
+   "custody_prl": 43147501.310211025,
    "top_owners": [
     [
      "U:prl1pf8czcgddmx8",
@@ -161,6 +161,10 @@
      6776669.52577
     ],
     [
+     "W10",
+     6742450.00589078
+    ],
+    [
      "W8",
      6717952.55
     ],
@@ -171,24 +175,20 @@
     [
      "W9",
      6438461.47525243
-    ],
-    [
-     "W10",
-     5815152.0122764
     ]
    ]
   },
   "stress": {
-   "top10_pct": 37.54018404473628,
-   "top100_pct": 69.87307645717355,
-   "top10_noncust_pct": 38.71599214655623,
-   "top100_noncust_pct": 72.0615934154155,
-   "custody_pct": 3.0370088344088493,
-   "custody_prl": 13091607.520171331,
+   "top10_pct": 37.53829972433781,
+   "top100_pct": 69.77384347844702,
+   "top10_noncust_pct": 38.70770833975919,
+   "top100_noncust_pct": 71.94746706539543,
+   "custody_pct": 3.0211259348056356,
+   "custody_prl": 13023835.360735672,
    "top_owners": [
     [
      "BIG",
-     39130727.33622267
+     38880700.92731837
     ],
     [
      "U:prl1pf8czcgddmx8",
@@ -219,6 +219,10 @@
      6776669.52577
     ],
     [
+     "W10",
+     6742450.00589078
+    ],
+    [
      "W8",
      6717952.55
     ],
@@ -229,10 +233,6 @@
     [
      "W9",
      6438461.47525243
-    ],
-    [
-     "W10",
-     5815152.0122764
     ]
    ]
   }
@@ -246,7 +246,7 @@
    ],
    "n_addr": 1,
    "prl": 32320217.26802097,
-   "pct": 7.497687753146798,
+   "pct": 7.497288156862538,
    "confidence": "low"
   },
   {
@@ -259,7 +259,7 @@
    ],
    "n_addr": 3,
    "prl": 25308454.09716881,
-   "pct": 5.871089441071681,
+   "pct": 5.870776535866443,
    "confidence": "medium"
   },
   {
@@ -272,7 +272,7 @@
    ],
    "n_addr": 3,
    "prl": 13979698.99194374,
-   "pct": 3.2430294962244623,
+   "pct": 3.2428566559330148,
    "confidence": "medium"
   },
   {
@@ -287,7 +287,7 @@
    ],
    "n_addr": 5,
    "prl": 13860009.99876941,
-   "pct": 3.2152638815669903,
+   "pct": 3.215092521069956,
    "confidence": "medium"
   },
   {
@@ -298,7 +298,7 @@
    ],
    "n_addr": 1,
    "prl": 10399826.77095816,
-   "pct": 2.4125658923899844,
+   "pct": 2.4124373124333536,
    "confidence": "low"
   },
   {
@@ -309,7 +309,7 @@
    ],
    "n_addr": 1,
    "prl": 6838665.99999778,
-   "pct": 1.5864429960617148,
+   "pct": 1.5863584450978327,
    "confidence": "medium"
   },
   {
@@ -320,50 +320,50 @@
    ],
    "n_addr": 1,
    "prl": 6776669.52577,
-   "pct": 1.5720609700468144,
+   "pct": 1.571977185586466,
    "confidence": "low"
   },
   {
-   "key": "W8",
+   "key": "W10",
    "name": "Holder (moved wallets)",
    "ranks": [
     11
    ],
    "n_addr": 1,
+   "prl": 6742450.00589078,
+   "pct": 1.5640393181211427,
+   "confidence": "medium"
+  },
+  {
+   "key": "W8",
+   "name": "Holder (moved wallets)",
+   "ranks": [
+    12
+   ],
+   "n_addr": 1,
    "prl": 6717952.55,
-   "pct": 1.5584397265235495,
+   "pct": 1.5583566680201195,
    "confidence": "medium"
   },
   {
    "key": "W9",
    "name": "Holder (moved wallets)",
    "ranks": [
-    12
-   ],
-   "n_addr": 1,
-   "prl": 6438461.47525243,
-   "pct": 1.493603008661442,
-   "confidence": "medium"
-  },
-  {
-   "key": "W10",
-   "name": "Holder (moved wallets)",
-   "ranks": [
     13
    ],
    "n_addr": 1,
-   "prl": 5815152.0122764,
-   "pct": 1.349006835677174,
+   "prl": 6438461.47525243,
+   "pct": 1.4935234056915572,
    "confidence": "medium"
   }
  ],
  "auto_labeled": {
-  "n": 60,
-  "prl": 117310462.51813595,
-  "pct_of_top200": 35.59948280518361,
-  "refetched_this_run": 3
+  "n": 62,
+  "prl": 116882939.6868212,
+  "pct_of_top200": 35.477068383443076,
+  "refetched_this_run": 6
  },
  "labels_version": "2026-11-19",
  "page": "https://cursor.com/canvas/store-d6e96841-b799-4ef6-afb0-d1e20a534760/624fb5da-70ab-4b0a-9e31-93715dd2ac72",
- "big_cluster_prl": 39130727.33622268
+ "big_cluster_prl": 38880700.92731838
 }
