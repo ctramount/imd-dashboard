@@ -1,16 +1,16 @@
 {
- "t": 1797484117488,
- "total_prl": 430636655.7414628,
- "raw_top10_pct": 26.238911897632324,
- "raw_top100_pct": 65.99216338627748,
+ "t": 1797494808781,
+ "total_prl": 430705615.54165,
+ "raw_top10_pct": 26.134509355437864,
+ "raw_top100_pct": 65.83728921018148,
  "scenarios": {
   "low": {
-   "top10_pct": 25.77442696554939,
-   "top100_pct": 57.94973863208828,
-   "top10_noncust_pct": 29.72268855528254,
-   "top100_noncust_pct": 66.82678282329256,
-   "custody_pct": 13.283662352379743,
-   "custody_prl": 57204319.31427585,
+   "top10_pct": 25.633059932975296,
+   "top100_pct": 57.77948016449053,
+   "top10_noncust_pct": 29.571776644416467,
+   "top100_noncust_pct": 66.65774146834288,
+   "custody_pct": 13.319175099967664,
+   "custody_prl": 57366435.0993859,
    "top_owners": [
     [
      "prl1pf8czcgddmx84kxvejd684h7hwecfv2grl5au36p977et36q4d4pq22nrdn",
@@ -21,8 +21,8 @@
      22820802.93898368
     ],
     [
-     "prl1pv89jg6mfp7hh9rchz6z3fdz69xnul7kxghrxnpz45jjd4kw5rq4s8mn2lz",
-     10990928.52398071
+     "prl1pjpucnh53qvgmztnqujgc7q72mye52evq5muqtsz6s92dnvzlpqfqlr6cg6",
+     10399826.76949433
     ],
     [
      "prl1p7zrnafa6kf4h50v4x6njxqe3m4n0qfeek4xjv0xnfrch6mmztvdq3ze6vk",
@@ -54,7 +54,7 @@
     ],
     [
      "prl1pweex8p0250cseqxha5dqwkg9w2g8vy0lt40xcsmc0f85lezulmfqagu3sh",
-     4595571.05357843
+     4595714.38805582
     ],
     [
      "C33",
@@ -63,12 +63,12 @@
    ]
   },
   "central": {
-   "top10_pct": 29.966378552004752,
-   "top100_pct": 59.468566384344925,
-   "top10_noncust_pct": 34.556785220538096,
-   "top100_noncust_pct": 68.57827255805113,
-   "custody_pct": 13.283662352379743,
-   "custody_prl": 57204319.31427585,
+   "top10_pct": 29.824340350694133,
+   "top100_pct": 59.31127200879005,
+   "top10_noncust_pct": 34.407079518555676,
+   "top100_noncust_pct": 68.42490490508463,
+   "custody_pct": 13.319175099967664,
+   "custody_prl": 57366435.0993859,
    "top_owners": [
     [
      "prl1pf8czcgddmx84kxvejd684h7hwecfv2grl5au36p977et36q4d4pq22nrdn",
@@ -87,8 +87,8 @@
      13860009.99876941
     ],
     [
-     "prl1pv89jg6mfp7hh9rchz6z3fdz69xnul7kxghrxnpz45jjd4kw5rq4s8mn2lz",
-     10990928.52398071
+     "prl1pjpucnh53qvgmztnqujgc7q72mye52evq5muqtsz6s92dnvzlpqfqlr6cg6",
+     10399826.76949433
     ],
     [
      "W7",
@@ -121,12 +121,12 @@
    ]
   },
   "high": {
-   "top10_pct": 30.661940152476067,
-   "top100_pct": 62.88619477800715,
-   "top10_noncust_pct": 34.157673858780285,
-   "top100_noncust_pct": 70.05577992668012,
-   "custody_pct": 10.234109385658973,
-   "custody_prl": 44071826.40332497,
+   "top10_pct": 30.519790585566174,
+   "top100_pct": 62.73281153470427,
+   "top10_noncust_pct": 34.012959025704966,
+   "top100_noncust_pct": 69.91294852810292,
+   "custody_pct": 10.27011039380273,
+   "custody_prl": 44233942.18843502,
    "top_owners": [
     [
      "U:prl1pf8czcgddmx8",
@@ -145,8 +145,8 @@
      13860009.99876941
     ],
     [
-     "U:prl1pv89jg6mfp7h",
-     10990928.52398071
+     "U:prl1pjpucnh53qvg",
+     10399826.76949433
     ],
     [
      "prl1p760e3l35q88c5qcx7ngwhljhtvk94nxqp2n4dd63cxssclcgvlhqq0txl2",
@@ -179,12 +179,12 @@
    ]
   },
   "stress": {
-   "top10_pct": 37.71514659772925,
-   "top100_pct": 69.93940122326033,
-   "top10_noncust_pct": 38.95424326722937,
-   "top100_noncust_pct": 72.23719632523647,
-   "custody_pct": 3.180902940405783,
-   "custody_prl": 13698134.04494532,
+   "top10_pct": 37.571867749729,
+   "top100_pct": 69.78488869886709,
+   "top10_noncust_pct": 38.82114509914624,
+   "top100_noncust_pct": 72.10525992352433,
+   "custody_pct": 3.2180332296399,
+   "custody_prl": 13860249.83005537,
    "top_owners": [
     [
      "BIG",
@@ -207,8 +207,8 @@
      13860009.99876941
     ],
     [
-     "U:prl1pv89jg6mfp7h",
-     10990928.52398071
+     "U:prl1pjpucnh53qvg",
+     10399826.76949433
     ],
     [
      "W7",
@@ -246,7 +246,7 @@
    ],
    "n_addr": 1,
    "prl": 32320217.26802097,
-   "pct": 7.505217411734859,
+   "pct": 7.504015759668113,
    "confidence": "low"
   },
   {
@@ -259,7 +259,7 @@
    ],
    "n_addr": 3,
    "prl": 25308454.09716881,
-   "pct": 5.87698556538183,
+   "pct": 5.876044607716855,
    "confidence": "medium"
   },
   {
@@ -272,7 +272,7 @@
    ],
    "n_addr": 3,
    "prl": 13979698.99194374,
-   "pct": 3.246286354298784,
+   "pct": 3.2457665949776495,
    "confidence": "medium"
   },
   {
@@ -287,18 +287,18 @@
    ],
    "n_addr": 5,
    "prl": 13860009.99876941,
-   "pct": 3.2184928556315024,
+   "pct": 3.2179775462967286,
    "confidence": "medium"
   },
   {
-   "key": "prl1pv89jg6mfp\u2026",
+   "key": "prl1pjpucnh53q\u2026",
    "name": "Unknown single owner",
    "ranks": [
     3
    ],
    "n_addr": 1,
-   "prl": 10990928.52398071,
-   "pct": 2.5522510398137657,
+   "prl": 10399826.76949433,
+   "pct": 2.414602084167312,
    "confidence": "low"
   },
   {
@@ -309,7 +309,7 @@
    ],
    "n_addr": 1,
    "prl": 6838665.99999778,
-   "pct": 1.5880362037976266,
+   "pct": 1.5877819450757704,
    "confidence": "medium"
   },
   {
@@ -320,7 +320,7 @@
    ],
    "n_addr": 1,
    "prl": 6776669.52577,
-   "pct": 1.5736397344304205,
+   "pct": 1.5733877807113672,
    "confidence": "low"
   },
   {
@@ -331,7 +331,7 @@
    ],
    "n_addr": 1,
    "prl": 6717952.55,
-   "pct": 1.5600048115813885,
+   "pct": 1.5597550409347662,
    "confidence": "medium"
   },
   {
@@ -342,7 +342,7 @@
    ],
    "n_addr": 1,
    "prl": 6438461.47525243,
-   "pct": 1.4951029805316498,
+   "pct": 1.4948636012454821,
    "confidence": "medium"
   },
   {
@@ -353,15 +353,15 @@
    ],
    "n_addr": 1,
    "prl": 5815152.0122764,
-   "pct": 1.3503615948029253,
+   "pct": 1.3501453899000917,
    "confidence": "medium"
   }
  ],
  "auto_labeled": {
-  "n": 59,
-  "prl": 116554010.08654054,
-  "pct_of_top200": 35.31626168549253,
-  "refetched_this_run": 1
+  "n": 60,
+  "prl": 116554098.10938455,
+  "pct_of_top200": 35.32567054186771,
+  "refetched_this_run": 5
  },
  "labels_version": "2026-11-19",
  "page": "https://cursor.com/canvas/store-d6e96841-b799-4ef6-afb0-d1e20a534760/624fb5da-70ab-4b0a-9e31-93715dd2ac72",
