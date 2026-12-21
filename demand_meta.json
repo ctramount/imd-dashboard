@@ -231,7 +231,7 @@
       "label": "surfsurf-funded auditor",
       "confidence": "medium",
       "jobs": 81,
-      "share": 0.0114,
+      "share": 0.0113,
       "evidence": "Received 50 IMD from surfsurf.eth (also funds Adam); imdember.com audit jobs.",
       "source": "manual"
     },
@@ -2721,8 +2721,8 @@
         "share": 0.0275
       },
       "organic": {
-        "jobs": 3135,
-        "share": 0.4393
+        "jobs": 3136,
+        "share": 0.4394
       }
     },
     "last_7d": {
@@ -2736,50 +2736,50 @@
       },
       "partner": {
         "jobs": 13,
-        "share": 0.1368
+        "share": 0.1354
       },
       "unclear_bot": {
         "jobs": 0,
         "share": 0.0
       },
       "organic": {
-        "jobs": 82,
-        "share": 0.8632
+        "jobs": 83,
+        "share": 0.8646
       }
     },
-    "total_paid_incl_swarm": 7136,
-    "total_paid_7d_incl_swarm": 95
+    "total_paid_incl_swarm": 7137,
+    "total_paid_7d_incl_swarm": 96
   },
   "counts": {
-    "cache_jobs": 7982,
-    "core_paid_non_oracle": 7000,
-    "core_ex_top": 4985,
+    "cache_jobs": 7983,
+    "core_paid_non_oracle": 7001,
+    "core_ex_top": 4986,
     "distinct_payers": 682,
     "simd_in_core": 432,
     "swarmbrain_excluded": 138,
     "unpaid_or_missing_payer": 846,
     "oracle_skipped_in_cache": 0,
     "top_wallet_jobs": 2015,
-    "top_wallet_share": 0.2879,
-    "paid_incl_swarm": 7136,
-    "organic_all": 3135,
-    "organic_share": 0.4393,
+    "top_wallet_share": 0.2878,
+    "paid_incl_swarm": 7137,
+    "organic_all": 3136,
+    "organic_share": 0.4394,
     "organic_payers": 547,
-    "organic_7d": 82,
-    "organic_share_7d": 0.8632,
+    "organic_7d": 83,
+    "organic_share_7d": 0.8646,
     "organic_payers_7d": 18,
     "new_organic_payers_week": 0
   },
   "last_7d": {
-    "paid_non_oracle": 95,
-    "ex_top": 95,
+    "paid_non_oracle": 96,
+    "ex_top": 96,
     "distinct_payers": 20,
     "top_share_pct": 0.0,
     "simd": 0,
-    "organic": 82,
-    "organic_share_pct": 86.32,
+    "organic": 83,
+    "organic_share_pct": 86.46,
     "organic_payers": 18,
-    "paid_incl_swarm": 95
+    "paid_incl_swarm": 96
   },
-  "as_of": "2026-12-21T09:11:13.937986+00:00"
+  "as_of": "2026-12-21T11:14:45.191423+00:00"
 }
