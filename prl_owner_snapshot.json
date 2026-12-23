@@ -1,16 +1,16 @@
 {
- "t": 1798002397991,
- "total_prl": 438946816.24616784,
- "raw_top10_pct": 26.037436540036904,
- "raw_top100_pct": 65.67885637401919,
+ "t": 1798006154817,
+ "total_prl": 438996645.84977144,
+ "raw_top10_pct": 26.03645477013679,
+ "raw_top100_pct": 65.67192149823795,
  "scenarios": {
   "low": {
-   "top10_pct": 25.628038700608315,
-   "top100_pct": 57.38803175044164,
-   "top10_noncust_pct": 29.668436935735787,
-   "top100_noncust_pct": 66.43556382695672,
-   "custody_pct": 13.618507250244758,
-   "custody_prl": 59778003.9952029,
+   "top10_pct": 25.62513769307825,
+   "top100_pct": 57.38561767740453,
+   "top10_noncust_pct": 29.664723617745487,
+   "top100_noncust_pct": 66.43197427554274,
+   "custody_pct": 13.617473659018861,
+   "custody_prl": 59780252.61256894,
    "top_owners": [
     [
      "prl1pf8czcgddmx84kxvejd684h7hwecfv2grl5au36p977et36q4d4pq22nrdn",
@@ -50,7 +50,7 @@
     ],
     [
      "prl1pweex8p0250cseqxha5dqwkg9w2g8vy0lt40xcsmc0f85lezulmfqagu3sh",
-     5382426.31025549
+     5382461.33459853
     ],
     [
      "prl1pdcpzac28ave4472m387ake92vvj6hqa43fnz7fc8gg8gmqgyedjqfvtuml",
@@ -63,12 +63,12 @@
    ]
   },
   "central": {
-   "top10_pct": 28.97411591157856,
-   "top100_pct": 58.76271233964191,
-   "top10_noncust_pct": 33.54204122810862,
-   "top100_noncust_pct": 68.02697020978306,
-   "custody_pct": 13.618507250244758,
-   "custody_prl": 59778003.9952029,
+   "top10_pct": 28.970827119456143,
+   "top100_pct": 58.76014222944713,
+   "top10_noncust_pct": 33.537832645804386,
+   "top100_noncust_pct": 68.02318098165004,
+   "custody_pct": 13.617473659018861,
+   "custody_prl": 59780252.61256894,
    "top_owners": [
     [
      "prl1pf8czcgddmx84kxvejd684h7hwecfv2grl5au36p977et36q4d4pq22nrdn",
@@ -112,7 +112,7 @@
     ],
     [
      "prl1pweex8p0250cseqxha5dqwkg9w2g8vy0lt40xcsmc0f85lezulmfqagu3sh",
-     5382426.31025549
+     5382461.33459853
     ],
     [
      "prl1pdcpzac28ave4472m387ake92vvj6hqa43fnz7fc8gg8gmqgyedjqfvtuml",
@@ -121,12 +121,12 @@
    ]
   },
   "high": {
-   "top10_pct": 30.182180598859674,
-   "top100_pct": 62.244847504629035,
-   "top10_noncust_pct": 33.76944959880582,
-   "top100_noncust_pct": 69.64288858149435,
-   "custody_pct": 10.622823417509899,
-   "custody_prl": 46628545.18661206,
+   "top10_pct": 30.178754681806886,
+   "top100_pct": 62.24188214445546,
+   "top10_noncust_pct": 33.76535448270886,
+   "top100_noncust_pct": 69.63903038535504,
+   "custody_pct": 10.622129860175646,
+   "custody_prl": 46630793.8039781,
    "top_owners": [
     [
      "U:prl1pf8czcgddmx8",
@@ -179,12 +179,12 @@
    ]
   },
   "stress": {
-   "top10_pct": 37.465430164665996,
-   "top100_pct": 69.52809707043536,
-   "top10_noncust_pct": 38.75984377224505,
-   "top100_noncust_pct": 71.93026126717604,
-   "custody_pct": 3.3395738517035722,
-   "custody_prl": 14658953.09824235,
+   "top10_pct": 37.461177540980614,
+   "top100_pct": 69.5243050036292,
+   "top10_noncust_pct": 38.75549760786357,
+   "top100_noncust_pct": 71.92643726452376,
+   "custody_pct": 3.3397070010019125,
+   "custody_prl": 14661201.71560839,
    "top_owners": [
     [
      "BIG",
@@ -246,7 +246,7 @@
    ],
    "n_addr": 1,
    "prl": 32320217.26802097,
-   "pct": 7.363128304340021,
+   "pct": 7.36229253083661,
    "confidence": "low"
   },
   {
@@ -259,7 +259,7 @@
    ],
    "n_addr": 3,
    "prl": 25308454.09716881,
-   "pct": 5.765722215188698,
+   "pct": 5.765067759954957,
    "confidence": "medium"
   },
   {
@@ -274,7 +274,7 @@
    ],
    "n_addr": 5,
    "prl": 13860009.99876941,
-   "pct": 3.1575602067920028,
+   "pct": 3.157201798647097,
    "confidence": "medium"
   },
   {
@@ -287,7 +287,7 @@
    ],
    "n_addr": 3,
    "prl": 10995510.99194374,
-   "pct": 2.504975679280766,
+   "pct": 2.504691344659271,
    "confidence": "low"
   },
   {
@@ -298,7 +298,7 @@
    ],
    "n_addr": 1,
    "prl": 10695498.61183373,
-   "pct": 2.4366274491521858,
+   "pct": 2.4363508725972878,
    "confidence": "low"
   },
   {
@@ -309,7 +309,7 @@
    ],
    "n_addr": 1,
    "prl": 7205021.35470078,
-   "pct": 1.6414337883385166,
+   "pct": 1.6412474725755428,
    "confidence": "medium"
   },
   {
@@ -320,7 +320,7 @@
    ],
    "n_addr": 1,
    "prl": 6838665.99999778,
-   "pct": 1.5579714322754208,
+   "pct": 1.5577945901522976,
    "confidence": "medium"
   },
   {
@@ -331,7 +331,7 @@
    ],
    "n_addr": 1,
    "prl": 6776669.52577,
-   "pct": 1.5438475175018798,
+   "pct": 1.5436722785551844,
    "confidence": "low"
   },
   {
@@ -342,7 +342,7 @@
    ],
    "n_addr": 1,
    "prl": 6742450.00589078,
-   "pct": 1.5360516938137478,
+   "pct": 1.5358773397549164,
    "confidence": "medium"
   },
   {
@@ -353,15 +353,15 @@
    ],
    "n_addr": 1,
    "prl": 6438461.47525243,
-   "pct": 1.4667976248953236,
+   "pct": 1.4666311317229812,
    "confidence": "medium"
   }
  ],
  "auto_labeled": {
   "n": 65,
-  "prl": 122139179.68863283,
-  "pct_of_top200": 36.35642315490379,
-  "refetched_this_run": 4
+  "prl": 122157143.19336565,
+  "pct_of_top200": 36.35957890634913,
+  "refetched_this_run": 1
  },
  "labels_version": "2026-11-19",
  "page": "https://cursor.com/canvas/store-d6e96841-b799-4ef6-afb0-d1e20a534760/624fb5da-70ab-4b0a-9e31-93715dd2ac72",
