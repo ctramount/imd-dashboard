@@ -1,16 +1,16 @@
 {
- "t": 1798006154817,
- "total_prl": 438996645.84977144,
- "raw_top10_pct": 26.03645477013679,
- "raw_top100_pct": 65.67192149823795,
+ "t": 1798013318406,
+ "total_prl": 439081764.6001296,
+ "raw_top10_pct": 26.031333403316633,
+ "raw_top100_pct": 65.66800218572027,
  "scenarios": {
   "low": {
-   "top10_pct": 25.62513769307825,
-   "top100_pct": 57.38561767740453,
-   "top10_noncust_pct": 29.664723617745487,
-   "top100_noncust_pct": 66.43197427554274,
-   "custody_pct": 13.617473659018861,
-   "custody_prl": 59780252.61256894,
+   "top10_pct": 25.657299184712148,
+   "top100_pct": 57.64346013527821,
+   "top10_noncust_pct": 29.567352866866557,
+   "top100_noncust_pct": 66.42805674973259,
+   "custody_pct": 13.224226395106381,
+   "custody_prl": 58065166.61034921,
    "top_owners": [
     [
      "prl1pf8czcgddmx84kxvejd684h7hwecfv2grl5au36p977et36q4d4pq22nrdn",
@@ -22,7 +22,7 @@
     ],
     [
      "prl1p0d64jwzeh6vanhusjdutc3x6jzh5qnzvgg22pnpezdalzzxtlfgspknrz4",
-     10695498.61183373
+     10695498.61384349
     ],
     [
      "prl1p7zrnafa6kf4h50v4x6njxqe3m4n0qfeek4xjv0xnfrch6mmztvdq3ze6vk",
@@ -50,7 +50,7 @@
     ],
     [
      "prl1pweex8p0250cseqxha5dqwkg9w2g8vy0lt40xcsmc0f85lezulmfqagu3sh",
-     5382461.33459853
+     5545488.37455854
     ],
     [
      "prl1pdcpzac28ave4472m387ake92vvj6hqa43fnz7fc8gg8gmqgyedjqfvtuml",
@@ -63,12 +63,12 @@
    ]
   },
   "central": {
-   "top10_pct": 28.970827119456143,
-   "top100_pct": 58.76014222944713,
-   "top10_noncust_pct": 33.537832645804386,
-   "top100_noncust_pct": 68.02318098165004,
-   "custody_pct": 13.617473659018861,
-   "custody_prl": 59780252.61256894,
+   "top10_pct": 28.965210943611265,
+   "top100_pct": 59.02596236891261,
+   "top10_noncust_pct": 33.37937507246585,
+   "top100_noncust_pct": 68.021245927082,
+   "custody_pct": 13.224226395106381,
+   "custody_prl": 58065166.61034921,
    "top_owners": [
     [
      "prl1pf8czcgddmx84kxvejd684h7hwecfv2grl5au36p977et36q4d4pq22nrdn",
@@ -88,7 +88,7 @@
     ],
     [
      "prl1p0d64jwzeh6vanhusjdutc3x6jzh5qnzvgg22pnpezdalzzxtlfgspknrz4",
-     10695498.61183373
+     10695498.61384349
     ],
     [
      "W8",
@@ -112,7 +112,7 @@
     ],
     [
      "prl1pweex8p0250cseqxha5dqwkg9w2g8vy0lt40xcsmc0f85lezulmfqagu3sh",
-     5382461.33459853
+     5545488.37455854
     ],
     [
      "prl1pdcpzac28ave4472m387ake92vvj6hqa43fnz7fc8gg8gmqgyedjqfvtuml",
@@ -121,12 +121,12 @@
    ]
   },
   "high": {
-   "top10_pct": 30.178754681806886,
-   "top100_pct": 62.24188214445546,
-   "top10_noncust_pct": 33.76535448270886,
-   "top100_noncust_pct": 69.63903038535504,
-   "custody_pct": 10.622129860175646,
-   "custody_prl": 46630793.8039781,
+   "top10_pct": 30.172904341637906,
+   "top100_pct": 62.50830267161796,
+   "top10_noncust_pct": 33.61114396568718,
+   "top100_noncust_pct": 69.63120077397394,
+   "custody_pct": 10.229463262420603,
+   "custody_prl": 44915707.80175837,
    "top_owners": [
     [
      "U:prl1pf8czcgddmx8",
@@ -146,7 +146,7 @@
     ],
     [
      "U:prl1p0d64jwzeh6v",
-     10695498.61183373
+     10695498.61384349
     ],
     [
      "prl1p760e3l35q88c5qcx7ngwhljhtvk94nxqp2n4dd63cxssclcgvlhqq0txl2",
@@ -179,16 +179,16 @@
    ]
   },
   "stress": {
-   "top10_pct": 37.461177540980614,
-   "top100_pct": 69.5243050036292,
-   "top10_noncust_pct": 38.75549760786357,
-   "top100_noncust_pct": 71.92643726452376,
-   "custody_pct": 3.3397070010019125,
-   "custody_prl": 14661201.71560839,
+   "top10_pct": 37.06248016590814,
+   "top100_pct": 69.3978784958882,
+   "top10_noncust_pct": 38.34309642686695,
+   "top100_noncust_pct": 71.79577662035388,
+   "custody_pct": 3.339887438150371,
+   "custody_prl": 14664836.699088711,
    "top_owners": [
     [
      "BIG",
-     40726627.06621273
+     39007906.08051267
     ],
     [
      "U:prl1pf8czcgddmx8",
@@ -208,7 +208,7 @@
     ],
     [
      "U:prl1p0d64jwzeh6v",
-     10695498.61183373
+     10695498.61384349
     ],
     [
      "W8",
@@ -246,7 +246,7 @@
    ],
    "n_addr": 1,
    "prl": 32320217.26802097,
-   "pct": 7.36229253083661,
+   "pct": 7.360865304314081,
    "confidence": "low"
   },
   {
@@ -259,7 +259,7 @@
    ],
    "n_addr": 3,
    "prl": 25308454.09716881,
-   "pct": 5.765067759954957,
+   "pct": 5.7639501654588505,
    "confidence": "medium"
   },
   {
@@ -274,7 +274,7 @@
    ],
    "n_addr": 5,
    "prl": 13860009.99876941,
-   "pct": 3.157201798647097,
+   "pct": 3.1565897553025635,
    "confidence": "medium"
   },
   {
@@ -287,7 +287,7 @@
    ],
    "n_addr": 3,
    "prl": 10995510.99194374,
-   "pct": 2.504691344659271,
+   "pct": 2.504205794553394,
    "confidence": "low"
   },
   {
@@ -297,8 +297,8 @@
     4
    ],
    "n_addr": 1,
-   "prl": 10695498.61183373,
-   "pct": 2.4363508725972878,
+   "prl": 10695498.61384349,
+   "pct": 2.435878571177705,
    "confidence": "low"
   },
   {
@@ -309,7 +309,7 @@
    ],
    "n_addr": 1,
    "prl": 7205021.35470078,
-   "pct": 1.6412474725755428,
+   "pct": 1.64092930647265,
    "confidence": "medium"
   },
   {
@@ -320,7 +320,7 @@
    ],
    "n_addr": 1,
    "prl": 6838665.99999778,
-   "pct": 1.5577945901522976,
+   "pct": 1.557492601913389,
    "confidence": "medium"
   },
   {
@@ -331,7 +331,7 @@
    ],
    "n_addr": 1,
    "prl": 6776669.52577,
-   "pct": 1.5436722785551844,
+   "pct": 1.5433730280148372,
    "confidence": "low"
   },
   {
@@ -342,7 +342,7 @@
    ],
    "n_addr": 1,
    "prl": 6742450.00589078,
-   "pct": 1.5358773397549164,
+   "pct": 1.535579600312281,
    "confidence": "medium"
   },
   {
@@ -353,17 +353,17 @@
    ],
    "n_addr": 1,
    "prl": 6438461.47525243,
-   "pct": 1.4666311317229812,
+   "pct": 1.4663468160915125,
    "confidence": "medium"
   }
  ],
  "auto_labeled": {
-  "n": 65,
-  "prl": 122157143.19336565,
-  "pct_of_top200": 36.35957890634913,
-  "refetched_this_run": 1
+  "n": 64,
+  "prl": 121505657.54643121,
+  "pct_of_top200": 36.1909182447284,
+  "refetched_this_run": 5
  },
  "labels_version": "2026-11-19",
  "page": "https://cursor.com/canvas/store-d6e96841-b799-4ef6-afb0-d1e20a534760/624fb5da-70ab-4b0a-9e31-93715dd2ac72",
- "big_cluster_prl": 40726627.06621273
+ "big_cluster_prl": 39007906.08051268
 }
