@@ -2714,15 +2714,15 @@
       },
       "partner": {
         "jobs": 3571,
-        "share": 0.4952
+        "share": 0.4951
       },
       "unclear_bot": {
         "jobs": 196,
         "share": 0.0272
       },
       "organic": {
-        "jobs": 3199,
-        "share": 0.4436
+        "jobs": 3200,
+        "share": 0.4437
       }
     },
     "last_7d": {
@@ -2732,54 +2732,54 @@
       },
       "team_adjacent": {
         "jobs": 4,
-        "share": 0.0323
+        "share": 0.032
       },
       "partner": {
         "jobs": 20,
-        "share": 0.1613
+        "share": 0.16
       },
       "unclear_bot": {
         "jobs": 0,
         "share": 0.0
       },
       "organic": {
-        "jobs": 100,
-        "share": 0.8065
+        "jobs": 101,
+        "share": 0.808
       }
     },
-    "total_paid_incl_swarm": 7211,
-    "total_paid_7d_incl_swarm": 124
+    "total_paid_incl_swarm": 7212,
+    "total_paid_7d_incl_swarm": 125
   },
   "counts": {
-    "cache_jobs": 8059,
-    "core_paid_non_oracle": 7075,
-    "core_ex_top": 5060,
+    "cache_jobs": 8061,
+    "core_paid_non_oracle": 7076,
+    "core_ex_top": 5061,
     "distinct_payers": 688,
     "simd_in_core": 432,
     "swarmbrain_excluded": 138,
-    "unpaid_or_missing_payer": 848,
+    "unpaid_or_missing_payer": 849,
     "oracle_skipped_in_cache": 0,
     "top_wallet_jobs": 2015,
     "top_wallet_share": 0.2848,
-    "paid_incl_swarm": 7211,
-    "organic_all": 3199,
-    "organic_share": 0.4436,
+    "paid_incl_swarm": 7212,
+    "organic_all": 3200,
+    "organic_share": 0.4437,
     "organic_payers": 553,
-    "organic_7d": 100,
-    "organic_share_7d": 0.8065,
+    "organic_7d": 101,
+    "organic_share_7d": 0.808,
     "organic_payers_7d": 20,
     "new_organic_payers_week": 6
   },
   "last_7d": {
-    "paid_non_oracle": 124,
-    "ex_top": 124,
+    "paid_non_oracle": 125,
+    "ex_top": 125,
     "distinct_payers": 24,
     "top_share_pct": 0.0,
     "simd": 0,
-    "organic": 100,
-    "organic_share_pct": 80.65,
+    "organic": 101,
+    "organic_share_pct": 80.8,
     "organic_payers": 20,
-    "paid_incl_swarm": 124
+    "paid_incl_swarm": 125
   },
-  "as_of": "2026-12-24T12:13:11.655336+00:00"
+  "as_of": "2026-12-24T13:08:24.345701+00:00"
 }
