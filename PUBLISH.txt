@@ -1,6 +1,6 @@
 Stable URL (GitHub Pages): https://ctramount.github.io/imd-dashboard/
 Repo: https://github.com/ctramount/imd-dashboard
-Last publish (box local): 2026-12-25 10:35:05 CET
+Last publish (box local): 2026-12-25 11:36:58 CET
 
 --- prior ship.place notes (anonymous drops are not stably updatable) ---
 Latest anonymous ship.place (one-shot; cannot overwrite without sp_ account key):
